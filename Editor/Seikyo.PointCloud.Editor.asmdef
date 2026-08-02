@@ -1,0 +1,11 @@
+{
+  "name": "Seikyo.PointCloud.Editor",
+  "rootNamespace": "Seikyo.PointCloud.Editor",
+  "references": [
+    "Seikyo.PointCloud.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

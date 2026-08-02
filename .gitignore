@@ -1,0 +1,15 @@
+# OS が勝手に作るファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタの作業ファイル
+*.swp
+.idea/
+.vs/
+
+# 点群の実データは絶対に入れない。
+# GitHub は1ファイル100MBまでで、LASは平気で超える。
+# テストデータは Samples~ の LasTestFileWriter で生成する。
+*.las
+*.laz

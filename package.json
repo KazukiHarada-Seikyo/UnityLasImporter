@@ -1,0 +1,26 @@
+{
+  "name": "jp.seikyo.lasimporter",
+  "version": "0.1.0",
+  "displayName": "LAS Importer for Unity",
+  "description": "LAS point cloud importer for Unity, built for survey-grid coordinates. Reads coordinates in double precision and anchors them before narrowing to float32, so millimetre survey data survives the trip into Unity. Generates LOD levels at import time.",
+  "unity": "2022.3",
+  "license": "MIT",
+  "keywords": [
+    "point cloud",
+    "las",
+    "lidar",
+    "survey",
+    "construction",
+    "gis"
+  ],
+  "author": {
+    "name": "Kazuki Harada"
+  },
+  "samples": [
+    {
+      "displayName": "Diagnostics",
+      "description": "Tools for inspecting LAS files and generating test data",
+      "path": "Samples~/Diagnostics"
+    }
+  ]
+}

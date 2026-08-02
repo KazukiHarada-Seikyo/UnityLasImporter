@@ -1,0 +1,14 @@
+# 改行コードを Git 側で正規化する。
+# Windows と macOS の共同作業で差分が全行になるのを防ぐ。
+* text=auto
+
+# Unity のアセットは YAML なのでテキスト扱いにする
+*.meta   text eol=lf
+*.asmdef text eol=lf
+*.shader text eol=lf
+*.cs     text diff=csharp
+
+# バイナリとして扱うもの
+*.png binary
+*.jpg binary
+*.zip binary

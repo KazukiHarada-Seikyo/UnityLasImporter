@@ -1,0 +1,6 @@
+{
+  "name": "Seikyo.PointCloud.Runtime",
+  "rootNamespace": "Seikyo.PointCloud",
+  "references": [],
+  "autoReferenced": true
+}
